@@ -1,0 +1,1 @@
+Place your own newline-separated .txt, .lst or .dic wordlists in this folder.

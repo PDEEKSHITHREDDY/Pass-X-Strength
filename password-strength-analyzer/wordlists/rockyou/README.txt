@@ -1,0 +1,1 @@
+Place your legally obtained RockYou.txt file in this folder. The analyzer streams readable .txt files.

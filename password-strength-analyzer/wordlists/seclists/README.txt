@@ -1,0 +1,1 @@
+Place selected SecLists password collection .txt files in this folder.
